@@ -2,6 +2,7 @@
 
 import { useState } from 'react'
 import { Zine } from '@/types'
+import { assetPath } from '@/lib/assetPath'
 
 interface Props {
   zines: Zine[]
@@ -43,7 +44,7 @@ export default function ZineLibrary({ zines }: Props) {
             {activeZine.images.map((src, i) => (
               <img
                 key={i}
-                src={src}
+                src={assetPath(src)}
                 alt={`${activeZine.title} — image ${i + 1}`}
                 className="w-full max-w-4xl object-cover"
               />

@@ -1,11 +1,14 @@
 import type { NextConfig } from 'next'
 
 const nextConfig: NextConfig = {
-  output: 'export',        // static HTML export for GitHub Pages
-  trailingSlash: true,     // /zine → /zine/index.html (required for Pages routing)
-  basePath: '/selicia-portfolio', // ← change this to your repo name if different
+  output: 'export',
+  trailingSlash: true,
+  basePath: '/selicia-portfolio',
+  env: {
+    NEXT_PUBLIC_BASE_PATH: process.env.NODE_ENV === 'production' ? '/selicia-portfolio' : '',
+  },
   images: {
-    unoptimized: true,     // required for static export
+    unoptimized: true,
   },
 }
 

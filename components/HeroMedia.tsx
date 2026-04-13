@@ -1,6 +1,8 @@
 // ─── Toggle hero between video and image ───────────────────────────────────
 // Set USE_VIDEO to true  → plays /public/video/hero.mp4
 // Set USE_VIDEO to false → shows /public/images/hero.jpg
+import { assetPath } from '@/lib/assetPath'
+
 const USE_VIDEO = false
 // ───────────────────────────────────────────────────────────────────────────
 
@@ -15,17 +17,17 @@ export default function HeroMedia() {
           loop
           playsInline
         >
-          <source src="/video/hero.mp4" type="video/mp4" />
+          <source src={assetPath('/video/hero.mp4')} type="video/mp4" />
           {/* Fallback image if video fails to load */}
           <img
-            src="/images/hero.png"
+            src={assetPath('/images/hero.png')}
             alt="Hero"
             className="absolute inset-0 w-full h-full object-cover"
           />
         </video>
       ) : (
         <img
-          src="/images/hero.png"
+          src={assetPath('/images/hero.png')}
           alt="Hero"
           className="absolute inset-0 w-full h-full object-cover"
         />

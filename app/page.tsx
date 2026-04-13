@@ -1,6 +1,7 @@
 import ProjectVideo from '@/components/ProjectVideo'
 import Footer from '@/components/Footer'
 import { projects } from '@/data/projects'
+import { assetPath } from '@/lib/assetPath'
 
 export default function WorkPage() {
   return (
@@ -51,7 +52,7 @@ export default function WorkPage() {
             {project.images.map((src, i) => (
               <img
                 key={i}
-                src={src}
+                src={assetPath(src)}
                 alt={`${project.title} — ${i + 1}`}
                 className="w-full object-cover"
               />

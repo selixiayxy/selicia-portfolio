@@ -1,4 +1,5 @@
 import { archiveItems } from '@/data/archive'
+import { assetPath } from '@/lib/assetPath'
 
 export default function ArchivePage() {
   return (
@@ -10,7 +11,7 @@ export default function ArchivePage() {
             className={`overflow-hidden ${item.colSpan} ${item.rowSpan}`}
           >
             <img
-              src={item.src}
+              src={assetPath(item.src)}
               alt={item.alt}
               className="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
             />

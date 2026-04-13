@@ -2,6 +2,7 @@ import { projects } from '@/data/projects'
 import { notFound } from 'next/navigation'
 import Link from 'next/link'
 import ProjectVideo from '@/components/ProjectVideo'
+import { assetPath } from '@/lib/assetPath'
 
 interface Props {
   params: Promise<{ slug: string }>
@@ -54,7 +55,7 @@ export default async function ProjectPage({ params }: Props) {
         {project.images.map((src, i) => (
           <img
             key={i}
-            src={src}
+            src={assetPath(src)}
             alt={`${project.title} — ${i + 1}`}
             className="w-full object-cover"
           />
