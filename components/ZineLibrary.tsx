@@ -14,8 +14,8 @@ export default function ZineLibrary({ zines }: Props) {
   return (
     <div className="flex h-[calc(100vh-48px)] mt-12">
       {/* Left panel — zine list */}
-      <aside className="w-72 shrink-0 px-8 py-10 flex flex-col gap-2 border-r border-neutral-200">
-        <h2 className="text-sm font-medium text-neutral-400 mb-6 uppercase tracking-widest">
+      <aside className="w-72 shrink-0 px-8 py-10 flex flex-col gap-2 border-r border-[#6DFD7B]/30">
+        <h2 className="text-sm font-medium opacity-50 mb-6 uppercase tracking-widest">
           Selicia's ZINE Library
         </h2>
         <ul className="flex flex-col gap-1">
@@ -23,10 +23,10 @@ export default function ZineLibrary({ zines }: Props) {
             <li key={zine.id}>
               <button
                 onClick={() => setActiveId(zine.id)}
-                className={`text-left text-base transition-colors ${
+                className={`text-left text-base transition-opacity ${
                   activeId === zine.id
-                    ? 'underline underline-offset-4 text-black'
-                    : 'text-neutral-500 hover:text-black'
+                    ? 'underline underline-offset-4 opacity-100'
+                    : 'opacity-40 hover:opacity-100'
                 }`}
               >
                 {zine.title}

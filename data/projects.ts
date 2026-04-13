@@ -10,11 +10,7 @@ export const projects: Project[] = [
     description:
       'NetraHex invites the viewer to heed the call of the CyberWitch and enter an alternate post-human reality. The project endeavors to reimagine and reconstruct the enigmatic dynamics among the female body, technology, and power from the perspective of witchcraft.',
     thumbnail: '/images/Netrahex-1.png',
-    // ── Video: swap between local file and YouTube ──────────────────────────
-    // Local:   video: '/video/netrahex.mp4'
-    // YouTube: video: 'https://youtu.be/YOUR_VIDEO_ID'
-    video: 'https://vimeo.com/1001954885?fl=ip&fe=ec',
-    // ────────────────────────────────────────────────────────────────────────
+    videos: ['https://vimeo.com/1001954885?fl=ip&fe=ec'],
     images: [
       '/images/Netrahex-1.png',
       '/images/Netrahex-2.png',
@@ -73,37 +69,40 @@ export const projects: Project[] = [
   },
   {
     id: '5',
-    slug: 'HauntedImage (2023)',
-    title: 'HauntedImage (2023)',
+    slug: 'HauntedImage',
+    title: 'HauntedImage',
     year: '2023',
     tags: ['Moving Image', 'Machine Learning'],
     description:
       'A handmade jewellery brand and visual identity project exploring soft femininity through crystal, resin, and organic form.',
     thumbnail: 'https://picsum.photos/seed/luni/800/800',
+    videos: [
+      'https://youtu.be/1F5qp4wOzQI',
+      'https://vimeo.com/1001996869?fl=ip&fe=ec',
+    ],
     images: [
-      'https://picsum.photos/seed/luni1/1400/900',
-      'https://picsum.photos/seed/luni2/1400/900',
     ],
     colSpan: 'col-span-1',
     rowSpan: 'row-span-1',
   },
+  
   {
     id: '6',
-    slug: 'digital-ritual',
-    title: 'Digital Ritual',
-    year: '2024',
-    tags: ['Sculpture', 'Mixed Media', '3D Printing'],
+    slug: 'Praying ',
+    title: 'Praying',
+    year: '2025',
+    tags: ['Web Interaction', 'Machine Learing'],
     description:
-      'Digital Ritual is a series of sculptural works that interrogate the boundaries between physical and digital materiality, exploring how ritual gestures are translated through technological mediation.',
-    thumbnail: 'https://picsum.photos/seed/ritual/800/800',
+      'This work is guided by the conceptual parallels between Wiccan rituals and Guanyin devotion practices.Despite regional differences in religion and folk beliefs, there are shared visual and spiritual imaginings of the goddess across time and place. My project invites users to pray to the shared goddess—She who appears under many names, but is one. In this digital space, I hope you may find a connection with another woman, and together, weave a sisterhood across cyberspace.',
+    link: 'https://selixiayxy.github.io/Praying/',
+    thumbnail: '/images/archive-10.png',
     images: [
-      'https://picsum.photos/seed/ritual1/1400/900',
-      'https://picsum.photos/seed/ritual2/1400/900',
-      'https://picsum.photos/seed/ritual3/1400/900',
+      '/images/archive-10.png',
     ],
     colSpan: 'col-span-1',
     rowSpan: 'row-span-1',
   },
+  /*
   {
     id: '7',
     slug: 'celestial-bodies',
@@ -121,4 +120,5 @@ export const projects: Project[] = [
     colSpan: 'col-span-2',
     rowSpan: 'row-span-1',
   },
+  */
 ]

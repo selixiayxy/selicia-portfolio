@@ -13,8 +13,8 @@ export default function Header() {
   const pathname = usePathname()
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-6 py-3 bg-[#D58CFF]">
-      <Link href="/" className="text-[#aaff00] font-semibold text-lg tracking-tight leading-none">
+    <header className="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-6 py-3 bg-black">
+      <Link href="/" className="text-[#6DFD7B] font-semibold text-lg tracking-tight leading-none">
         Selicia Yao
       </Link>
       <nav className="flex items-center gap-8">
@@ -27,7 +27,7 @@ export default function Header() {
             <Link
               key={label}
               href={href}
-              className={`text-[#aaff00] text-sm tracking-wide transition-opacity hover:opacity-70 ${
+              className={`text-[#6DFD7B] text-sm tracking-wide transition-opacity hover:opacity-70 ${
                 isActive ? 'underline underline-offset-4' : ''
               }`}
             >

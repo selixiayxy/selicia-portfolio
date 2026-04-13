@@ -8,7 +8,8 @@ export interface Project {
   thumbnail: string
   images: string[]
   // Local path e.g. '/video/netrahex.mp4'  OR  YouTube URL e.g. 'https://youtu.be/xxxxx'
-  video?: string
+  videos?: string[]
+  link?: string
   colSpan: 'col-span-1' | 'col-span-2'
   rowSpan: 'row-span-1' | 'row-span-2'
 }
