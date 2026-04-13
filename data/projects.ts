@@ -12,7 +12,7 @@ export const projects: Project[] = [
     thumbnail: '/images/Netrahex-1.png',
     videos: ['https://vimeo.com/1001954885?fl=ip&fe=ec'],
     images: [
-      '/images/Netrahex-1.png',
+      'public/images/Netrahex-1.png',
       '/images/Netrahex-2.png',
       '/images/Netrahex-3.png',
     ],
